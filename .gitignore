@@ -11,7 +11,6 @@ log.txt
 *.sublime-workspace
 npm-debug.log*
 
-.vscode/
 .ng_pkg_build/
 .idea/
 .ionic/
@@ -34,3 +33,4 @@ $RECYCLE.BIN/
 .DS_Store
 Thumbs.db
 UserInterfaceState.xcuserstate
+config.bat
